@@ -3,43 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>环境概论（双语）· 期末刷题</title>
-<meta name="description" content="环境概论（双语）期末复习：118 个术语闪卡、选择题、判断、问答与数字速查。">
+<title>环境概论（双语）· 课程讲义</title>
+<meta name="description" content="环境概论（双语）期末复习讲义：六章中文讲解，术语中英对照，课件数字汇总。">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📗</text></svg>">
 </head>
 <body>
 <header class="topbar">
-  <div class="brand">
+  <a class="brand" href="#home">
     <span class="logo">环</span>
-    <div class="brand-text">
+    <span class="brand-text">
       <b>环境概论（双语）</b>
       <small>Introduction to Environmental Engineering</small>
-    </div>
-  </div>
-  <div class="mastery" title="术语掌握度">
-    <svg viewBox="0 0 36 36" class="ring">
-      <path class="ring-bg" d="M18 2.5a15.5 15.5 0 1 1 0 31 15.5 15.5 0 1 1 0-31"/>
-      <path class="ring-fg" id="ringPath" d="M18 2.5a15.5 15.5 0 1 1 0 31 15.5 15.5 0 1 1 0-31"/>
-    </svg>
-    <span id="masteryPct">0%</span>
-  </div>
+    </span>
+  </a>
+  <nav class="tabs" id="tabs">
+    <a href="#home" data-view="home">目录</a>
+    <a href="#terms" data-view="terms">术语表</a>
+    <a href="#nums" data-view="nums">数字</a>
+  </nav>
 </header>
-
-<nav class="tabs" id="tabs">
-  <a href="#home" data-view="home" class="on">首页</a>
-  <a href="#flash" data-view="flash">闪卡</a>
-  <a href="#quiz" data-view="quiz">选择</a>
-  <a href="#tf" data-view="tf">判断</a>
-  <a href="#qa" data-view="qa">问答</a>
-  <a href="#ref" data-view="ref">速查</a>
-</nav>
 
 <main id="app"></main>
 
-<footer class="foot">
-  <span>共 <b id="statTerms">0</b> 条术语 · <b id="statQa">0</b> 道问答 · 进度本机保存</span>
-</footer>
+<footer class="foot">内容整理自课程 PPT 的 40 页重点 · 中文讲解，术语保留英文原词</footer>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
