@@ -1,23 +1,22 @@
-# 环境概论（双语）· 期末刷题
+# 环境概论（双语）· 课程讲义
 
-Introduction to Environmental Engineering — final exam study app.
+Introduction to Environmental Engineering — 期末复习用的中文讲义站点。
 
-纯静态站点，无依赖、无构建：`index.html` + `style.css` + `app.js` + `data.js`。
+纯静态：`index.html` + `style.css` + `app.js` + `data.js`，无依赖、无构建。
 
-- **闪卡**：119 条术语，Leitner 三档（不会 / 模糊 / 记住了），按分类筛选
-- **选择**：从术语自动生成四选一（中译英 / 英译中），即时判分，错题可重练
-- **判断**：模拟卷 10 道原题，答完给改法
-- **问答**：8 条名词解释 + 27 道简答/流程，英文标准答案 + 中文要点
-- **速查**：数字、年份、限值 37 条 + 一页骨架 20 行，支持搜索
+## 内容
 
-学习进度存在浏览器 localStorage，换设备不同步。
-
-内容来自课程 PPT 的 40 页重点整理，覆盖：环境工程总论、水环境与给排水处理、大气环境与污染控制、固体废物、噪声控制。
+- **六章讲义**：环境工程总论 / 水环境 / 给水与污水处理 / 大气 / 固体废物 / 噪声
+- 每章有导语、本章目录，按小节排布 **119 个术语**
+- 每个术语：中文名 + 英文原词 + 中文解释；点「课堂英文原句」可展开课件里的英文定义（考试要写英文时照这个）
+- **术语表**：按章分组，可搜中文、英文或解释里的字
+- **数字与年份**：课件里出现的年份、限值、粒径、温度等，共 37 条，可搜索
 
 ## 本地打开
 
-直接双击 `index.html`，或 `python -m http.server` 后访问。
+双击 `index.html` 即可；或 `python -m http.server` 后访问。
 
-## 更新数据
+## 数据从哪来
 
-`data.js` 由 `gen_data.py` 从 Markdown 笔记生成，格式为 `window.DATA = {...}`。
+`data.js` 由 `gen_site.py` 从 Markdown 笔记（`01_glossary.md` 等）合并中文讲义 `cn_content.py` 生成，格式为 `window.DATA = {...}`。
+改内容：改 `cn_content.py` 的中文解释 → 跑 `gen_site.py` → 跑 `publish.py` 发布。
